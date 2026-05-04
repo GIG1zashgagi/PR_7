@@ -45,7 +45,7 @@ namespace DebugPractice
             }
         }
 
-    static void ShowMenu()
+        static void ShowMenu()
         {
             Console.WriteLine("\nГЛАВНОЕ МЕНЮ:");
             Console.WriteLine(new string('=', 40));
@@ -55,6 +55,22 @@ namespace DebugPractice
             Console.WriteLine("4. Выход");
             Console.WriteLine(new string('=', 40));
             Console.Write("Выберите пункт меню (1-4): ");
+        }
+
+        // ============================================================
+        // ЧАСТЬ 1: ПРИЛОЖЕНИЕ «ФИБОНАЧЧИ»
+        // ============================================================
+
+        static void RunFibonacciDemo()
+        {
+            Console.Clear();
+            Console.WriteLine("\n ЧИСЛА ФИБОНАЧЧИ \n");
+
+            Console.WriteLine("Программа для вычисления чисел Фибоначчи");
+            Console.Write("Введите количество чисел для вывода: ");
+
+            string? input = Console.ReadLine();
+            int count;
         }
     }
 }
