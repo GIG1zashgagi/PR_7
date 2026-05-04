@@ -45,5 +45,16 @@ namespace DebugPractice
             }
         }
 
+    static void ShowMenu()
+        {
+            Console.WriteLine("\nГЛАВНОЕ МЕНЮ:");
+            Console.WriteLine(new string('=', 40));
+            Console.WriteLine("1. Числа Фибоначчи");
+            Console.WriteLine("2. Каталог Галактик");
+            Console.WriteLine("3. Анализатор гласных букв");
+            Console.WriteLine("4. Выход");
+            Console.WriteLine(new string('=', 40));
+            Console.Write("Выберите пункт меню (1-4): ");
+        }
     }
 }
